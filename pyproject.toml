@@ -1,0 +1,16 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "qocen"
+version = "0.0.1"
+authors = [{ name="Jiri Tomcala", email="jiri.tomcala@vsb.cz" }]
+description = "Quantum Optimization of Community Energy Network (QOCEN) is software that performs quantum optimization of the internal connectivity of a community energy network using WS-RPS-QAOA. The number of shots per iteration, as well as the network's sources and consumers, can be specified as input parameters for the 'run' function. The program outputs an optimized instantaneous internal connectivity structure, which enables the highest possible degree of independence from the public distribution grid. See manual in README.md"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "qiskit-optimization>=0.7.0", 
+    "qiskit-aer", 
+]
+
